@@ -1,0 +1,20 @@
+# Build
+/build/
+/target/
+
+# Gradle
+.gradle/
+
+# Logs
+*.log
+
+# Allure
+allure-results/
+allure-report/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
