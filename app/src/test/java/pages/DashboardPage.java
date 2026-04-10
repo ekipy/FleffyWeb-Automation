@@ -1,8 +1,10 @@
 package pages;
 
 import java.time.Duration;
+import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.JavascriptExecutor;
@@ -151,5 +153,54 @@ public class DashboardPage {
             scrollToElement(locators.get(0));
         }
         return areElementsDisplayed(locators);
+    }
+
+    public void switchToNewTab() {
+        Set<String> handles = driver.getWindowHandles();
+        List<String> tabs = new ArrayList<>(handles);
+
+        driver.switchTo().window(tabs.get(1)); // pindah ke tab ke-2
+    }
+
+    //mapping locator
+    private Map<String, By> externalLinkMap = Map.of(
+        "playstore", getItOnGplay,
+        "appstore", getItOnAppStore,
+        "whatsapp", kontakWhatsapp,
+        "email", kontakEmail
+    );
+
+    //mapping expected behaviour
+    private Map<String, String> expectedLinkMap = Map.of(
+        "playstore", "https://play.google.com/store/apps/details?id=com.fleffy.mobile",
+        "appstore", "https://apps.apple.com/id/app/fleffy-kasir-laundry-sepatu/id6757413683",
+        "whatsapp", "https://api.whatsapp.com/send/?phone=6285280888753&text&type=phone_number&app_absent=0",
+        "email", "mailto:"
+    );
+
+    public void clickExternalLink(String type){
+        By locator = externalLinkMap.get(type.toLowerCase());
+
+        if(locator == null){
+            throw new IllegalArgumentException("Link tidak ditemukan: " + type);
+        }
+
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+
+        WebElement element = wait.until(
+            ExpectedConditions.elementToBeClickable(locator)
+        );
+
+        System.out.println("[DEBUG] Click: " + type);
+
+        element.click();
+    }
+
+    public boolean validateRedirectedURL(String type){
+        String expected = expectedLinkMap.get(type.toLowerCase());
+
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+
+        return wait.until(driver -> driver.getCurrentUrl().contains(expected));
     }
 }

@@ -1,4 +1,4 @@
-
+@DashboardCek
 Feature: Check Dashboard
 
 Scenario: Check Konten Dashboard
@@ -31,8 +31,30 @@ Scenario: Check Konten FAQ
     When user click tab "faq"
     Then system display "faq" konten correctly
 
-@DashboardCek
+
 Scenario: Check Konten Kontak
     Given user access website fleffy
     When user click tab "kontak"
     Then system display "kontak" konten correctly
+
+
+Scenario: Check function Playstore Button
+    Given user access website fleffy
+    When user click tab "beranda"
+    Then system display "beranda" konten correctly
+    And user click button download on "playstore"
+    Then user will be direct to "playstore"
+
+Scenario: Check function Appstore Button
+    Given user access website fleffy
+    When user click tab "beranda"
+    Then system display "beranda" konten correctly
+    And user click button download on "appstore"
+    Then user will be direct to "appstore"
+
+Scenario: Check function whatsapp Button
+    Given user access website fleffy
+    When user click tab "kontak"
+    Then system display "kontak" konten correctly
+    And user click button download on "whatsapp"
+    Then user will be direct the screen to "whatsapp"
