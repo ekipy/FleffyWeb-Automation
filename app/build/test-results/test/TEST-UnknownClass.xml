@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="UnknownClass" tests="12" skipped="2" failures="0" errors="0" timestamp="2026-04-10T22:40:17.001Z" hostname="FIMO" time="51.179">
+  <properties/>
+  <testcase name="Check Konten Dashboard" classname="UnknownClass" time="4.788"/>
+  <testcase name="Check Konten Fitur" classname="UnknownClass" time="4.675"/>
+  <testcase name="Check Konten Harga" classname="UnknownClass" time="5.146"/>
+  <testcase name="Check Konten Cara Registrasi" classname="UnknownClass" time="5.21"/>
+  <testcase name="Check Konten Testimoni" classname="UnknownClass" time="5.315"/>
+  <testcase name="Check Konten FAQ" classname="UnknownClass" time="4.245"/>
+  <testcase name="Check Konten Kontak" classname="UnknownClass" time="3.957"/>
+  <testcase name="Check function Playstore Button" classname="UnknownClass" time="6.128"/>
+  <testcase name="Check function Appstore Button" classname="UnknownClass" time="5.589"/>
+  <testcase name="Check function whatsapp Button" classname="UnknownClass" time="6.119"/>
+  <testcase name="User successfully Created Account" classname="UnknownClass" time="0.001">
+    <skipped/>
+  </testcase>
+  <testcase name="Check Validation on all field" classname="UnknownClass" time="0.0">
+    <skipped/>
+  </testcase>
+  <system-out><![CDATA[
+@DashboardCek
+Scenario: Check Konten Dashboard                 ?[90m# features/dashboard.feature:4?[0m
+  ?[32mGiven ?[0m?[32muser access website fleffy?[0m               ?[90m# steps.DashboardStep.openFleffyWeb()?[0m
+
+    Embedding Step Screenshot [image/png 552470 bytes]
+
+  ?[32mWhen ?[0m?[32muser click tab ?[0m?[32m?[1m"beranda"?[0m                  ?[90m# steps.DashboardStep.clickTabNavigation(java.lang.String)?[0m
+
+    Embedding Step Screenshot [image/png 577315 bytes]
+
+  ?[32mThen ?[0m?[32msystem display ?[0m?[32m?[1m"beranda"?[0m?[32m konten correctly?[0m ?[90m# steps.DashboardStep.displayKontenTabNavigation(java.lang.String)?[0m
+
+    Embedding Step Screenshot [image/png 576273 bytes]
+
+
+@DashboardCek
+Scenario: Check Konten Fitur                   ?[90m# features/dashboard.feature:9?[0m
+  ?[32mGiven ?[0m?[32muser access website fleffy?[0m             ?[90m# steps.DashboardStep.openFleffyWeb()?[0m
+
+    Embedding Step Screenshot [image/png 534872 bytes]
+
+  ?[32mWhen ?[0m?[32muser click tab ?[0m?[32m?[1m"fitur"?[0m                  ?[90m# steps.DashboardStep.clickTabNavigation(java.lang.String)?[0m
+
+    Embedding Step Screenshot [image/png 558508 bytes]
+
+  ?[32mThen ?[0m?[32msystem display ?[0m?[32m?[1m"fitur"?[0m?[32m konten correctly?[0m ?[90m# steps.DashboardStep.displayKontenTabNavigation(java.lang.String)?[0m
+
+    Embedding Step Screenshot [image/png 71829 bytes]
+
+
+@DashboardCek
+Scenario: Check Konten Harga                   ?[90m# features/dashboard.feature:14?[0m
+  ?[32mGiven ?[0m?[32muser access website fleffy?[0m             ?[90m# steps.DashboardStep.openFleffyWeb()?[0m
+
+    Embedding Step Screenshot [image/png 542560 bytes]
+
+  ?[32mWhen ?[0m?[32muser click tab ?[0m?[32m?[1m"harga"?[0m                  ?[90m# steps.DashboardStep.clickTabNavigation(java.lang.String)?[0m
+
+    Embedding Step Screenshot [image/png 575146 bytes]
+
+  ?[32mThen ?[0m?[32msystem display ?[0m?[32m?[1m"harga"?[0m?[32m konten correctly?[0m ?[90m# steps.DashboardStep.displayKontenTabNavigation(java.lang.String)?[0m
+
+    Embedding Step Screenshot [image/png 202129 bytes]
+
+
+@DashboardCek
+Scenario: Check Konten Cara Registrasi              ?[90m# features/dashboard.feature:19?[0m
+  ?[32mGiven ?[0m?[32muser access website fleffy?[0m                  ?[90m# steps.DashboardStep.openFleffyWeb()?[0m
+
+    Embedding Step Screenshot [image/png 509942 bytes]
+
+  ?[32mWhen ?[0m?[32muser click tab ?[0m?[32m?[1m"registrasi"?[0m                  ?[90m# steps.DashboardStep.clickTabNavigation(java.lang.String)?[0m
+
+    Embedding Step Screenshot [image/png 564841 bytes]
+
+  ?[32mThen ?[0m?[32msystem display ?[0m?[32m?[1m"registrasi"?[0m?[32m konten correctly?[0m ?[90m# steps.DashboardStep.displayKontenTabNavigation(java.lang.String)?[0m
+
+    Embedding Step Screenshot [image/png 102202 bytes]
+
+
+@DashboardCek
+Scenario: Check Konten Testimoni                   ?[90m# features/dashboard.feature:24?[0m
+  ?[32mGiven ?[0m?[32muser access website fleffy?[0m                 ?[90m# steps.DashboardStep.openFleffyWeb()?[0m
+
+    Embedding Step Screenshot [image/png 538551 bytes]
+
+  ?[32mWhen ?[0m?[32muser click tab ?[0m?[32m?[1m"testimoni"?[0m                  ?[90m# steps.DashboardStep.clickTabNavigation(java.lang.String)?[0m
+
+    Embedding Step Screenshot [image/png 576125 bytes]
+
+  ?[32mThen ?[0m?[32msystem display ?[0m?[32m?[1m"testimoni"?[0m?[32m konten correctly?[0m ?[90m# steps.DashboardStep.displayKontenTabNavigation(java.lang.String)?[0m
+
+    Embedding Step Screenshot [image/png 65438 bytes]
+
+
+@DashboardCek
+Scenario: Check Konten FAQ                   ?[90m# features/dashboard.feature:29?[0m
+  ?[32mGiven ?[0m?[32muser access website fleffy?[0m           ?[90m# steps.DashboardStep.openFleffyWeb()?[0m
+
+    Embedding Step Screenshot [image/png 542278 bytes]
+
+  ?[32mWhen ?[0m?[32muser click tab ?[0m?[32m?[1m"faq"?[0m                  ?[90m# steps.DashboardStep.clickTabNavigation(java.lang.String)?[0m
+
+    Embedding Step Screenshot [image/png 558589 bytes]
+
+  ?[32mThen ?[0m?[32msystem display ?[0m?[32m?[1m"faq"?[0m?[32m konten correctly?[0m ?[90m# steps.DashboardStep.displayKontenTabNavigation(java.lang.String)?[0m
+
+    Embedding Step Screenshot [image/png 50283 bytes]
+
+
+@DashboardCek
+Scenario: Check Konten Kontak                   ?[90m# features/dashboard.feature:35?[0m
+  ?[32mGiven ?[0m?[32muser access website fleffy?[0m              ?[90m# steps.DashboardStep.openFleffyWeb()?[0m
+
+    Embedding Step Screenshot [image/png 500769 bytes]
+
+  ?[32mWhen ?[0m?[32muser click tab ?[0m?[32m?[1m"kontak"?[0m                  ?[90m# steps.DashboardStep.clickTabNavigation(java.lang.String)?[0m
+
+    Embedding Step Screenshot [image/png 77646 bytes]
+
+  ?[32mThen ?[0m?[32msystem display ?[0m?[32m?[1m"kontak"?[0m?[32m konten correctly?[0m ?[90m# steps.DashboardStep.displayKontenTabNavigation(java.lang.String)?[0m
+
+    Embedding Step Screenshot [image/png 94841 bytes]
+
+
+@DashboardCek
+Scenario: Check function Playstore Button        ?[90m# features/dashboard.feature:41?[0m
+  ?[32mGiven ?[0m?[32muser access website fleffy?[0m               ?[90m# steps.DashboardStep.openFleffyWeb()?[0m
+
+    Embedding Step Screenshot [image/png 540123 bytes]
+
+  ?[32mWhen ?[0m?[32muser click tab ?[0m?[32m?[1m"beranda"?[0m                  ?[90m# steps.DashboardStep.clickTabNavigation(java.lang.String)?[0m
+
+    Embedding Step Screenshot [image/png 577902 bytes]
+
+  ?[32mThen ?[0m?[32msystem display ?[0m?[32m?[1m"beranda"?[0m?[32m konten correctly?[0m ?[90m# steps.DashboardStep.displayKontenTabNavigation(java.lang.String)?[0m
+
+    Embedding Step Screenshot [image/png 576010 bytes]
+
+[DEBUG] Click: playstore
+  ?[32mAnd ?[0m?[32muser click button download on ?[0m?[32m?[1m"playstore"?[0m  ?[90m# steps.DashboardStep.clickButtonExternalLink(java.lang.String)?[0m
+
+    Embedding Step Screenshot [image/png 581710 bytes]
+
+  ?[32mThen ?[0m?[32muser will be direct to ?[0m?[32m?[1m"playstore"?[0m        ?[90m# steps.DashboardStep.directToExternalLink(java.lang.String)?[0m
+
+    Embedding Step Screenshot [image/png 251769 bytes]
+
+
+@DashboardCek
+Scenario: Check function Appstore Button         ?[90m# features/dashboard.feature:48?[0m
+  ?[32mGiven ?[0m?[32muser access website fleffy?[0m               ?[90m# steps.DashboardStep.openFleffyWeb()?[0m
+
+    Embedding Step Screenshot [image/png 539546 bytes]
+
+  ?[32mWhen ?[0m?[32muser click tab ?[0m?[32m?[1m"beranda"?[0m                  ?[90m# steps.DashboardStep.clickTabNavigation(java.lang.String)?[0m
+
+    Embedding Step Screenshot [image/png 577871 bytes]
+
+  ?[32mThen ?[0m?[32msystem display ?[0m?[32m?[1m"beranda"?[0m?[32m konten correctly?[0m ?[90m# steps.DashboardStep.displayKontenTabNavigation(java.lang.String)?[0m
+
+    Embedding Step Screenshot [image/png 576536 bytes]
+
+[DEBUG] Click: appstore
+  ?[32mAnd ?[0m?[32muser click button download on ?[0m?[32m?[1m"appstore"?[0m   ?[90m# steps.DashboardStep.clickButtonExternalLink(java.lang.String)?[0m
+
+    Embedding Step Screenshot [image/png 579853 bytes]
+
+  ?[32mThen ?[0m?[32muser will be direct to ?[0m?[32m?[1m"appstore"?[0m         ?[90m# steps.DashboardStep.directToExternalLink(java.lang.String)?[0m
+
+    Embedding Step Screenshot [image/png 524657 bytes]
+
+
+@DashboardCek
+Scenario: Check function whatsapp Button            ?[90m# features/dashboard.feature:55?[0m
+  ?[32mGiven ?[0m?[32muser access website fleffy?[0m                  ?[90m# steps.DashboardStep.openFleffyWeb()?[0m
+
+    Embedding Step Screenshot [image/png 542961 bytes]
+
+  ?[32mWhen ?[0m?[32muser click tab ?[0m?[32m?[1m"kontak"?[0m                      ?[90m# steps.DashboardStep.clickTabNavigation(java.lang.String)?[0m
+
+    Embedding Step Screenshot [image/png 79931 bytes]
+
+  ?[32mThen ?[0m?[32msystem display ?[0m?[32m?[1m"kontak"?[0m?[32m konten correctly?[0m     ?[90m# steps.DashboardStep.displayKontenTabNavigation(java.lang.String)?[0m
+
+    Embedding Step Screenshot [image/png 73870 bytes]
+
+[DEBUG] Click: whatsapp
+  ?[32mAnd ?[0m?[32muser click button download on ?[0m?[32m?[1m"whatsapp"?[0m      ?[90m# steps.DashboardStep.clickButtonExternalLink(java.lang.String)?[0m
+
+    Embedding Step Screenshot [image/png 65538 bytes]
+
+  ?[32mThen ?[0m?[32muser will be direct the screen to ?[0m?[32m?[1m"whatsapp"?[0m ?[90m# steps.DashboardStep.directToExternalLinkWhatsapp(java.lang.String)?[0m
+
+    Embedding Step Screenshot [image/png 65538 bytes]
+
+]]></system-out>
+  <system-err><![CDATA[Apr 11, 2026 5:40:18 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 11, 2026 5:40:18 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.178. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Apr 11, 2026 5:40:22 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 11, 2026 5:40:22 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.178. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Apr 11, 2026 5:40:27 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 11, 2026 5:40:27 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.178. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Apr 11, 2026 5:40:32 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 11, 2026 5:40:32 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.178. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Apr 11, 2026 5:40:37 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 11, 2026 5:40:37 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.178. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Apr 11, 2026 5:40:42 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 11, 2026 5:40:42 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.178. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Apr 11, 2026 5:40:47 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 11, 2026 5:40:47 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.178. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Apr 11, 2026 5:40:51 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 11, 2026 5:40:51 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.178. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Apr 11, 2026 5:40:57 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 11, 2026 5:40:57 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.178. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Apr 11, 2026 5:41:02 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 146
+Apr 11, 2026 5:41:02 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 146.0.7680.178. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.23.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+]]></system-err>
+</testsuite>
