@@ -132,7 +132,7 @@ public class RegisterPage {
 
         WebElement element = wait.until(ExpectedConditions.visibilityOfElementLocated(successMessage));
 
-        wait.until(ExpectedConditions.textToBePresentInElement(element, "Registrasi berhasil! 🎉"));
+        wait.until(ExpectedConditions.textToBePresentInElement(element, "Registrasi berhasil!"));
 
         return element.isDisplayed();
     }
