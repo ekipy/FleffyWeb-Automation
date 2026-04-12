@@ -26,6 +26,9 @@ public class DriverFactory {
         //headless
         options.addArguments("--headless=new");
         options.addArguments("--window-size=1920,1200");
+        options.addArguments("--force-device-scale-factor=1");
+        options.addArguments("--disable-gpu");
+        options.addArguments("--start-maximized");
         options.addArguments("--no-sandbox");
         options.addArguments("--disable-dev-shm-usage");
 
