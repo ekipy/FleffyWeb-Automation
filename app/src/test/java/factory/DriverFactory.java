@@ -23,6 +23,11 @@ public class DriverFactory {
         options.addArguments("--disable-features=PasswordManagerUI");
         options.addArguments("--disable-save-password-bubble");
         options.addArguments("--incognito");
+        //headless
+        options.addArguments("--headless=new");
+        options.addArguments("--window-size=1920,1080");
+        options.addArguments("--no-sandbox");
+        options.addArguments("--disable-dev-shm-usage");
 
         Map<String, Object> prefs = new HashMap<>();
         prefs.put("credentials_enable_service", false);
