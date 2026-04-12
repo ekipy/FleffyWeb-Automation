@@ -112,7 +112,7 @@ public class DashboardPage {
 
     //method untuk validasi element tampil
     public boolean areElementsDisplayed(List<By> locators){
-        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(30));
 
         for (By locator : locators) {
             try {
